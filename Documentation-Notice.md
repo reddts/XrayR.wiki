@@ -1,7 +1,7 @@
 # 文档说明与 Docker 简要部署
 
-> [!WARNING]
-> 旧文档站 [XrayR-doc](https://xrayr-project.github.io/XrayR-doc/) 及其 Docker 安装页面对应早期版本，没有跟随当前代码持续更新。请勿直接照搬旧教程；不同分支或 Release 的配置、安装方式可能不同。
+> [!CAUTION]
+> 旧文档站 [XrayR-doc](https://xrayr-project.github.io/XrayR-doc/) 及其 Docker 安装页面已废弃，不再维护。页面内容仅供历史参考，请勿用于当前版本部署。
 
 ## 当前版本以什么为准
 
